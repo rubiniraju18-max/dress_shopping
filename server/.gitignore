@@ -1,0 +1,9 @@
+// gitignore for server
+node_modules/
+.env
+.env.local
+uploads/
+dist/
+.DS_Store
+*.log
+npm-debug.log*
